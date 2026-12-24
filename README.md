@@ -8,6 +8,10 @@ Ampliora is a multiplayer space simulation set in our own solar system, built by
 
 Its inspirations are Limit Theory, Homeworld, The Expanse and Farscape.
 
+## A real solar system
+
+Ampliora aims to simulate accurately how spaceships and physics work in the real solar system. We are building the planetary orbits and rotations from scientific data from NASA's Jet Propulsion Laboratory and other published sources (IMCCE and the International Astronomical Union), so that they are accurate for the date the game is set, 200 years from today. Asteroids, and maybe comets, are meant to be accurate too. Ampliora is not affiliated with or endorsed by NASA.
+
 **Status: early development.** Nothing is playable yet, the source repository is private, and there are no release dates. This page shows what is being built and how it is going.
 
 ## Features
@@ -57,10 +61,10 @@ The first development screenshots will appear here.
 <!-- METRICS:BEGIN -->
 | | Project age | Work time | Human answer time | Agent time | Tokens |
 |---|---|---|---|---|---|
-| Ampliora | 15 days | 13.3 h | 3.4 h | 16.1 h | 864.2M |
+| Ampliora | 16 days | 14.4 h | 3.5 h | 19.2 h | 957.0M |
 | Predecessor prototype (reference) | 76 days | 224.7 h | 16.1 h | 331.0 h | 12.2B |
 
-Generated from the development session logs; last updated 2026-12-23. Tokens include cached context.
+Generated from the development session logs; last updated 2026-12-24. Tokens include cached context.
 <!-- METRICS:END -->
 
 ## Links and status
