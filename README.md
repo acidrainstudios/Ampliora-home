@@ -57,10 +57,10 @@ The first development screenshots will appear here.
 <!-- METRICS:BEGIN -->
 | | Project age | Work time | Human answer time | Agent time | Tokens |
 |---|---|---|---|---|---|
-| Ampliora | 9 days | 6.1 h | 1.8 h | 8.0 h | 359.1M |
-| Predecessor prototype (reference) | 76 days | 224.7 h | 16.1 h | 914.1 h | 12.2B |
+| Ampliora | 15 days | 13.3 h | 3.4 h | 16.1 h | 864.2M |
+| Predecessor prototype (reference) | 76 days | 224.7 h | 16.1 h | 331.0 h | 12.2B |
 
-Generated from the development session logs; last updated 2026-12-17. Tokens include cached context.
+Generated from the development session logs; last updated 2026-12-23. Tokens include cached context.
 <!-- METRICS:END -->
 
 ## Links and status
